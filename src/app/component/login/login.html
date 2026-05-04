@@ -1,0 +1,74 @@
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- Simple Header -->
+    <header class="p-8">
+        <div class="max-w-7xl mx-auto flex justify-center">
+            <a href="index.html" class="text-3xl font-serif tracking-tighter text-[#2a2a2a]">CERAMICA<span class="text-[#c58b75]">.</span></a>
+        </div>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-6 py-12">
+        <div class="login-container w-full max-w-md space-y-12">
+            
+            <!-- Tab Navigation -->
+            <div class="flex justify-center gap-12 border-b border-[#e8e4db] pb-4">
+                <a routerLink="/login" routerLinkActive="border-b-2 border-[#2a2a2a] text-[#2a2a2a]" class="text-[10px] hover:text-[#2a2a2a] uppercase tracking-[0.3em] font-black pb-4 -mb-[18px]">Login</a>
+                <a routerLink="/registration" routerLinkActive="border-b-2 border-[#2a2a2a] text-[#2a2a2a]" class="text-[10px] uppercase tracking-[0.3em] font-black text-[#999] hover:text-[#2a2a2a] transition-colors pb-4">Create Account</a>
+            </div>
+
+            <div class="space-y-8">
+                <div class="text-center space-y-2">
+                    <h2 class="text-3xl font-serif">Welcome Back</h2>
+                    <p class="text-xs text-[#999] font-light">Enter your details to access your studio profile.</p>
+                </div>
+
+                <form class="space-y-6" (submit)="Login($event.preventDefault())">
+                    <div class="space-y-2">
+                        <label class="text-[9px] uppercase tracking-widest font-black text-[#777]">Email Address</label>
+                        <input [value]="email()" (input)="email.set($event.target.value)" type="email" required class="auth-input w-full px-6 py-4 text-sm" placeholder="jane@example.com">
+                    </div>
+
+                    <div class="space-y-2 relative">
+                        <div class="flex justify-between items-center">
+                            <label class="text-[9px] uppercase tracking-widest font-black text-[#777]">Password</label>
+                            <a href="#" class="text-[8px] uppercase tracking-widest text-[#c58b75] font-bold">Forgot?</a>
+                        </div>
+                        <input type="password" required [value]="password()" (input)="password.set($event.target.value)" class="auth-input w-full px-6 py-4 text-sm" placeholder="••••••••">
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#2a2a2a] text-white py-5 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-[#c58b75] transition-all duration-500 shadow-lg shadow-black/5">
+                        Sign In
+                    </button>
+                </form>
+
+                <div class="relative py-4">
+                    <div class="absolute inset-0 flex items-center"><div class="w-full border-t border-[#e8e4db]"></div></div>
+                    <div class="relative flex justify-center text-[9px] uppercase tracking-widest"><span class="bg-[#fdfcfb] px-4 text-[#999]">Or continue with</span></div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <button class="border border-[#e8e4db] py-4 text-[9px] uppercase tracking-widest font-bold hover:bg-[#f7f4ef] transition-colors flex items-center justify-center gap-2">
+                        Google
+                    </button>
+                    <button class="border border-[#e8e4db] py-4 text-[9px] uppercase tracking-widest font-bold hover:bg-[#f7f4ef] transition-colors flex items-center justify-center gap-2">
+                        Apple
+                    </button>
+                </div>
+            </div>
+
+            <!-- Guest Access Section -->
+            <div class="bg-[#f7f4ef] p-8 text-center space-y-4">
+                <h3 class="text-sm font-serif">Checking on an order?</h3>
+                <p class="text-[10px] text-[#777] font-light leading-relaxed">You don't need an account to track your delivery.</p>
+                <a href="#" class="inline-block text-[9px] uppercase tracking-widest font-black border-b border-[#2a2a2a] pb-1">Guest Order Tracking</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="p-12 text-center">
+        <a href="index.html" class="text-[9px] uppercase tracking-widest text-[#999] hover:text-[#2a2a2a] transition-colors">Return to Home</a>
+    </footer>
+
+</body>

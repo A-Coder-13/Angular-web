@@ -1,0 +1,193 @@
+ <main *ngIf="!childActive">
+        <!-- Category Header -->
+        <section class="max-w-7xl mx-auto px-6 pt-20 pb-12">
+            <div class="flex flex-col md:flex-row justify-between items-end gap-8">
+                <div class="space-y-4">
+                    <span class="text-[#c58b75] uppercase tracking-[0.5em] text-[10px] font-black">All Objects</span>
+                    <h2 class="text-5xl font-serif text-[#2a2a2a]">The Full Collection</h2>
+                </div>
+                <!-- Filter/Sort Bar -->
+                <div class="flex gap-4 w-full md:w-auto">
+                    <select class="flex-1 md:w-48 bg-transparent border-b border-[#2a2a2a] py-2 text-[10px] uppercase tracking-widest font-bold focus:outline-none cursor-pointer">
+                        <option>Sort By: Newest</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                    </select>
+                    <select class="flex-1 md:w-48 bg-transparent border-b border-[#2a2a2a] py-2 text-[10px] uppercase tracking-widest font-bold focus:outline-none cursor-pointer">
+                        <option>All Categories</option>
+                        <option>Dinnerware</option>
+                        <option>Drinkware</option>
+                        <option>Decoration</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="max-w-7xl mx-auto px-6 pb-32">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+                
+                <!-- Product 1 -->
+                <div class="product-card group cursor-pointer">
+                    <div class="aspect-[4/5] bg-[#f7f4ef] mb-6 relative overflow-hidden flex items-center justify-center">
+                        <div class="product-image w-full h-full flex items-center justify-center relative">
+                            <div class="w-48 h-48 bg-[#e8e4db] rounded-full blur-2xl opacity-50"></div>
+                            <span class="absolute italic font-serif text-[#999] opacity-30">Lunar Bowl</span>
+                        </div>
+                        <div class="add-to-cart absolute bottom-0 left-0 right-0 bg-[#2a2a2a] text-white py-5 text-center text-[10px] uppercase tracking-[0.2em] font-bold">
+                            Add to Basket — £42
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-sm font-medium text-[#2a2a2a]">Lunar Speckle Bowl</h4>
+                            <p class="text-[10px] text-[#999] uppercase tracking-widest mt-1">Dinnerware</p>
+                        </div>
+                        <p class="text-sm font-serif">£42.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card group cursor-pointer">
+                    <div class="aspect-[4/5] bg-[#f7f4ef] mb-6 relative overflow-hidden flex items-center justify-center">
+                        <span class="absolute top-4 left-4 bg-[#c58b75] text-white text-[9px] px-3 py-1 uppercase tracking-widest font-bold z-10">Limited</span>
+                        <div class="product-image w-full h-full flex items-center justify-center relative">
+                            <div class="w-48 h-48 bg-[#d6cfc4] rounded-full blur-2xl opacity-50"></div>
+                            <span class="absolute italic font-serif text-[#999] opacity-30">Tall Vase</span>
+                        </div>
+                        <div class="add-to-cart absolute bottom-0 left-0 right-0 bg-[#2a2a2a] text-white py-5 text-center text-[10px] uppercase tracking-[0.2em] font-bold">
+                            Add to Basket — £85
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-sm font-medium text-[#2a2a2a]">Midnight Folded Vase</h4>
+                            <p class="text-[10px] text-[#999] uppercase tracking-widest mt-1">Decoration</p>
+                        </div>
+                        <p class="text-sm font-serif">£85.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card group cursor-pointer">
+                    <div class="aspect-[4/5] bg-[#f7f4ef] mb-6 relative overflow-hidden flex items-center justify-center">
+                        <div class="product-image w-full h-full flex items-center justify-center relative">
+                            <div class="w-48 h-48 bg-[#e0dcd1] rounded-full blur-2xl opacity-50"></div>
+                            <span class="absolute italic font-serif text-[#999] opacity-30">Tea Mug</span>
+                        </div>
+                        <div class="add-to-cart absolute bottom-0 left-0 right-0 bg-[#2a2a2a] text-white py-5 text-center text-[10px] uppercase tracking-[0.2em] font-bold">
+                            Add to Basket — £28
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-sm font-medium text-[#2a2a2a]">Raw Clay Tea Mug</h4>
+                            <p class="text-[10px] text-[#999] uppercase tracking-widest mt-1">Drinkware</p>
+                        </div>
+                        <p class="text-sm font-serif">£28.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card group cursor-pointer">
+                    <div class="aspect-[4/5] bg-[#f7f4ef] mb-6 relative overflow-hidden flex items-center justify-center">
+                        <div class="product-image w-full h-full flex items-center justify-center relative">
+                            <div class="w-48 h-48 bg-[#e8e4db] rounded-full blur-2xl opacity-50"></div>
+                            <span class="absolute italic font-serif text-[#999] opacity-30">Dinner Plate</span>
+                        </div>
+                        <div class="add-to-cart absolute bottom-0 left-0 right-0 bg-[#2a2a2a] text-white py-5 text-center text-[10px] uppercase tracking-[0.2em] font-bold">
+                            Add to Basket — £38
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-sm font-medium text-[#2a2a2a]">Cracked Glaze Dinner Plate</h4>
+                            <p class="text-[10px] text-[#999] uppercase tracking-widest mt-1">Dinnerware</p>
+                        </div>
+                        <p class="text-sm font-serif">£38.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card group cursor-pointer">
+                    <div class="aspect-[4/5] bg-[#f7f4ef] mb-6 relative overflow-hidden flex items-center justify-center">
+                        <div class="product-image w-full h-full flex items-center justify-center relative">
+                            <div class="w-48 h-48 bg-[#e8e4db] rounded-full blur-2xl opacity-50"></div>
+                            <span class="absolute italic font-serif text-[#999] opacity-30">Small Bowl</span>
+                        </div>
+                        <div class="add-to-cart absolute bottom-0 left-0 right-0 bg-[#2a2a2a] text-white py-5 text-center text-[10px] uppercase tracking-[0.2em] font-bold">
+                            Add to Basket — £24
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-sm font-medium text-[#2a2a2a]">Ash Grey Tapas Bowl</h4>
+                            <p class="text-[10px] text-[#999] uppercase tracking-widest mt-1">Dinnerware</p>
+                        </div>
+                        <p class="text-sm font-serif">£24.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card group cursor-pointer">
+                    <div class="aspect-[4/5] bg-[#f7f4ef] mb-6 relative overflow-hidden flex items-center justify-center">
+                        <span class="absolute top-4 left-4 bg-[#2a2a2a] text-white text-[9px] px-3 py-1 uppercase tracking-widest font-bold z-10">New Arrival</span>
+                        <div class="product-image w-full h-full flex items-center justify-center relative">
+                            <div class="w-48 h-48 bg-[#e8e4db] rounded-full blur-2xl opacity-50"></div>
+                            <span class="absolute italic font-serif text-[#999] opacity-30">Serving Pot</span>
+                        </div>
+                        <div class="add-to-cart absolute bottom-0 left-0 right-0 bg-[#2a2a2a] text-white py-5 text-center text-[10px] uppercase tracking-[0.2em] font-bold">
+                            Add to Basket — £110
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-sm font-medium text-[#2a2a2a]">Large Lidded Serving Pot</h4>
+                            <p class="text-[10px] text-[#999] uppercase tracking-widest mt-1">Decoration</p>
+                        </div>
+                        <p class="text-sm font-serif">£110.00</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Section: Curation -->
+        <section class="bg-[#1a1a1a] text-white py-32 px-6">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-20">
+                <div class="w-full md:w-1/2 relative">
+                    <div class="aspect-square bg-white/5 flex items-center justify-center border border-white/10">
+                        <span class="italic font-serif text-white/20 text-2xl">The Morning Ritual Bundle</span>
+                    </div>
+                    <div class="absolute -bottom-8 -right-8 bg-[#c58b75] p-8 hidden md:block">
+                        <p class="text-[10px] uppercase tracking-[0.3em] font-black">Save 15%</p>
+                        <p class="text-2xl font-serif mt-2">Bundle & Save</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 space-y-8">
+                    <span class="text-[#c58b75] uppercase tracking-[0.5em] text-[10px] font-black">Curated Bundles</span>
+                    <h3 class="text-5xl font-serif leading-tight">The Breakfast Set for Two</h3>
+                    <p class="text-white/60 font-light leading-relaxed">
+                        Thoughtfully paired to elevate your morning routine. This set includes two Lunar Speckle Mugs, two Cereal Bowls, and a small matching milk jug.
+                    </p>
+                    <div class="pt-4">
+                        <button class="bg-white text-[#1a1a1a] px-12 py-5 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-[#c58b75] hover:text-white transition-all duration-500">
+                            Shop The Set — £125
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Help Section -->
+        <section class="max-w-7xl mx-auto px-6 py-32 text-center border-b border-[#e8e4db]">
+            <div class="max-w-xl mx-auto space-y-6">
+                <h4 class="text-2xl font-serif">Care for your pieces</h4>
+                <p class="text-[#777] text-sm font-light leading-relaxed">
+                    Our stoneware is dishwasher and microwave safe, though we recommend hand-washing to prolong the life of the unique glazes. Each piece is vitrified at high temperatures for maximum strength.
+                </p>
+                <a href="#" class="inline-block text-[10px] uppercase tracking-widest font-bold border-b border-[#2a2a2a] pb-1 hover:text-[#c58b75] hover:border-[#c58b75] transition-colors">Read Care Guide</a>
+            </div>
+        </section>
+    </main>
+    <router-outlet></router-outlet>

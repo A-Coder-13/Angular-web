@@ -1,0 +1,17 @@
+body { font-family: 'Inter', sans-serif; background-color: #fdfcfb; color: #333; }
+.font-serif { font-family: 'Playfair Display', serif; }
+
+.quantity-btn {
+          width: 32px;
+          height: 32px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #e8e4db;
+          transition: all 0.2s ease;
+}
+.quantity-btn:hover {
+          background-color: #2a2a2a;
+          color: white;
+          border-color: #2a2a2a;
+}

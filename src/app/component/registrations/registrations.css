@@ -1,0 +1,27 @@
+body { font-family: 'Inter', sans-serif; background-color: #fdfcfb; color: #333; }
+.font-serif { font-family: 'Playfair Display', serif; }
+
+.auth-input {
+          background-color: transparent;
+          border: 1px solid #e8e4db;
+          transition: all 0.4s ease;
+}
+.auth-input:focus {
+          outline: none;
+          border-color: #2a2a2a;
+          background-color: white;
+}
+
+.register-container {
+          animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+          from { opacity: 0; transform: translateY(20px); }
+          to { opacity: 1; transform: translateY(0); }
+}
+
+.benefit-card {
+          border-left: 1px solid #e8e4db;
+          padding-left: 1.5rem;
+}

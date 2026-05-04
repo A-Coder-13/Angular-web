@@ -1,0 +1,87 @@
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="p-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif tracking-tighter text-[#2a2a2a]">CERAMICA<span class="text-[#c58b75]">.</span></a>
+            <a routerLink="/login" class="text-[10px] uppercase tracking-widest font-black text-[#999] hover:text-[#2a2a2a]">Login</a>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-6 py-12 lg:py-24">
+        <div class="grid lg:grid-cols-2 gap-24 items-center">
+            
+            <!-- Left: Brand Value & Benefits -->
+            <div class="space-y-12 register-container">
+                <div class="space-y-6">
+                    <span class="text-[#c58b75] uppercase tracking-[0.5em] text-[10px] font-black">Studio Membership</span>
+                    <h2 class="text-5xl md:text-7xl font-serif text-[#2a2a2a] leading-tight">Join our <br/><span class="italic font-normal">Circle</span></h2>
+                    <p class="text-[#777] font-light leading-relaxed max-w-md">Create a profile to save your favorite objects, track artisanal deliveries, and receive invitations to private studio events.</p>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="benefit-card">
+                        <h4 class="text-[10px] uppercase tracking-widest font-black mb-1">Kiln Openings</h4>
+                        <p class="text-xs text-[#999] font-light">Be the first to browse new collections 24 hours before public release.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4 class="text-[10px] uppercase tracking-widest font-black mb-1">Curation Tools</h4>
+                        <p class="text-xs text-[#999] font-light">Build and save your dream dinner sets to share with family or architects.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4 class="text-[10px] uppercase tracking-widest font-black mb-1">Studio Journal</h4>
+                        <p class="text-xs text-[#999] font-light">Receive our seasonal digital magazine exploring the art of slower living.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Registration Form -->
+            <div class="bg-white border border-[#e8e4db] p-8 md:p-12 register-container" style="animation-delay: 0.1s;">
+                <form class="space-y-6" (submit)="create($event.preventDefault())">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[9px] uppercase tracking-widest font-black text-[#777]">First Name</label>
+                            <input [value]="first_name()" (input)="first_name.set($event.target.value)" required type="text" class="auth-input w-full px-5 py-4 text-sm" placeholder="Elena">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[9px] uppercase tracking-widest font-black text-[#777]">Last Name</label>
+                            <input [value]="last_name()" (input)="last_name.set($event.target.value)" type="text" class="auth-input w-full px-5 py-4 text-sm" required placeholder="Rossi">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[9px] uppercase tracking-widest font-black text-[#777]">Email Address</label>
+                        <input [value]="email()" (input)="email.set($event.target.value)" type="email" class="auth-input w-full px-5 py-4 text-sm" required placeholder="elena@studio.com">
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[9px] uppercase tracking-widest font-black text-[#777]">Choose Password</label>
+                        <input [value]="password()" (input)="password.set($event.target.value)" type="password" class="auth-input w-full px-5 py-4 text-sm" required placeholder="Minimum 8 characters">
+                    </div>
+
+                    <div class="pt-4 flex items-start gap-3">
+                        <input type="checkbox" id="newsletter" class="mt-1 accent-[#2a2a2a]">
+                        <label for="newsletter" class="text-[10px] text-[#999] leading-tight font-light">
+                            I wish to receive updates on kiln openings and studio news. You can unsubscribe at any time.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#2a2a2a] text-white py-5 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-[#c58b75] transition-all duration-500">
+                        Create Studio Profile
+                    </button>
+                    
+                    <p class="text-center text-[10px] text-[#999] font-light pt-4">
+                        By creating an account, you agree to our 
+                        <a href="#" class="underline underline-offset-2 hover:text-[#2a2a2a]">Terms of Service</a>.
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="p-12 text-center border-t border-[#e8e4db]">
+        <p class="text-[9px] uppercase tracking-[0.4em] text-[#ccc]">Ceramica — Dedicated to the craft of living well.</p>
+    </footer>
+
+</body>

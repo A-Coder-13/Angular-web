@@ -1,0 +1,7 @@
+@if (router.url.includes('/login') || router.url.includes('/registration') || router.url.includes('/cart')) {
+          <router-outlet></router-outlet>
+} @else {
+          <app-nav></app-nav>
+          <router-outlet></router-outlet>
+          <app-footer></app-footer>
+}

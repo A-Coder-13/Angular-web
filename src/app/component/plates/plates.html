@@ -1,0 +1,84 @@
+<main>
+<!-- Hero -->
+<section class="max-w-7xl mx-auto px-6 py-20 text-center">
+          <div class="max-w-2xl mx-auto space-y-6">
+          <span class="text-[#c58b75] uppercase tracking-[0.5em] text-[10px] font-black">Foundation of the Table</span>
+          <h2 class="text-5xl md:text-7xl font-serif text-[#2a2a2a]">Plates</h2>
+          <p class="text-[#777] font-light leading-relaxed">The canvas of the meal. Our plates are designed with a focus on 'rim architecture'—balancing a wide surface area for plating with enough depth for sauces and textures.</p>
+          </div>
+</section>
+
+<!-- Product Grid -->
+<section class="max-w-7xl mx-auto px-6 pb-32">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          
+          <!-- Plate 1 -->
+           @for(plate of PlatesData(); track plate.id){
+          <div class="plate-hover group cursor-pointer space-y-6">
+          <div class="aspect-square bg-[#f7f4ef] relative overflow-hidden flex items-center justify-center">
+                    <div class="plate-bg w-4/5 h-4/5 rounded-full border border-[#e8e4db] shadow-inner bg-white/40"></div>
+                    <div class="absolute inset-0 flex items-center justify-center italic text-[#999] text-[10px] uppercase tracking-widest">{{plate.type}}</div>
+          </div>
+          <div class="space-y-1">
+                    <h4 class="text-sm font-bold uppercase tracking-widest">{{plate.title}}</h4>
+                    <p class="text-[10px] text-[#c58b75] font-black uppercase tracking-widest">{{plate.size}} — £{{plate.price}}</p>
+                    <p class="text-xs text-[#999] font-light leading-relaxed pt-2">{{plate.description}}</p>
+          </div>
+          </div>
+          }
+          
+
+          </div>
+</section>
+
+<!-- Technical: Profile Guide -->
+<section class="bg-[#2a2a2a] text-[#fdfcfb] py-32 px-6">
+          <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-20 space-y-4">
+          <span class="text-[#c58b75] uppercase tracking-[0.5em] text-[10px] font-black">Rim Architecture</span>
+          <h3 class="text-3xl font-serif">Compare the Profiles</h3>
+          </div>
+          
+          <div class="space-y-16">
+          <!-- Profile Item -->
+          <div class="grid grid-cols-4 items-center gap-8">
+                    <p class="text-[10px] uppercase tracking-widest font-bold">Classic Rim</p>
+                    <div class="col-span-2 profile-line relative">
+                    <div class="absolute right-0 -top-2 w-4 h-4 border-t border-r border-white/20"></div>
+                    </div>
+                    <p class="text-[9px] text-white/40 uppercase tracking-widest text-right">Sharp 90° Edge</p>
+          </div>
+
+          <!-- Profile Item -->
+          <div class="grid grid-cols-4 items-center gap-8">
+                    <p class="text-[10px] uppercase tracking-widest font-bold">The Coupe</p>
+                    <div class="col-span-2 h-4 border-b border-white/20 rounded-[100%]"></div>
+                    <p class="text-[9px] text-white/40 uppercase tracking-widest text-right">Soft 15° Curve</p>
+          </div>
+
+          <!-- Profile Item -->
+          <div class="grid grid-cols-4 items-center gap-8">
+                    <p class="text-[10px] uppercase tracking-widest font-bold">Stack Height</p>
+                    <div class="col-span-2 flex gap-1">
+                    <div class="h-1 w-full bg-white/10"></div>
+                    <div class="h-1 w-full bg-white/10"></div>
+                    <div class="h-1 w-full bg-white/10"></div>
+                    <div class="h-1 w-full bg-white/10"></div>
+                    </div>
+                    <p class="text-[9px] text-white/40 uppercase tracking-widest text-right">Highly Stackable</p>
+          </div>
+          </div>
+          </div>
+</section>
+
+<!-- Upsell: Mix & Match -->
+<section class="py-32 px-6 text-center">
+          <div class="max-w-xl mx-auto space-y-8">
+          <h4 class="text-2xl font-serif italic text-[#2a2a2a]">The Tone-on-Tone Table</h4>
+          <p class="text-sm text-[#777] font-light leading-relaxed">Our plates are designed to be layered. Try mixing a Sand Dinner Plate with a Slate Side Plate for a table setting that feels collected, not just bought.</p>
+          <div class="pt-4">
+          <button class="text-[10px] uppercase tracking-[0.4em] font-black border-b border-[#2a2a2a] pb-2">View Glaze Combinations</button>
+          </div>
+          </div>
+</section>
+</main>

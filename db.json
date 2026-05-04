@@ -1,0 +1,171 @@
+{
+  "plates": [
+    {
+      "id": "1",
+      "type": "Dinner Plate",
+      "title": "Classic Dinner Plate",
+      "size": "26cm",
+      "price": 32,
+      "description": "A wide, flat surface with a subtle 1cm upright rim. Ideal for formal plating."
+    },
+    {
+      "id": "2",
+      "type": "Salad Plate",
+      "title": "Elegant Salad Plate",
+      "size": "20cm",
+      "price": 24,
+      "description": "Perfect for starters and light meals with a refined minimalist finish."
+    },
+    {
+      "id": "3",
+      "type": "Dessert Plate",
+      "title": "Modern Dessert Plate",
+      "size": "18cm",
+      "price": 20,
+      "description": "Compact and stylish, ideal for desserts and small servings."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "first_name": "Hina",
+      "last_name": "Khan",
+      "email": "hinakhan@gmail.com",
+      "password": "HinaKhan@123"
+    },
+    {
+      "first_name": "Elena",
+      "last_name": "Rossi",
+      "email": "elena@gmail.com",
+      "password": "Elena@123",
+      "id": "zTySeNzipdk"
+    }
+  ],
+  "main_categories": [
+    {
+      "id": "1",
+      "name": "Dinnerware",
+      "slug": "dinnerware",
+      "is_active": true
+    },
+    {
+      "id": "2",
+      "name": "Drinkware",
+      "slug": "drinkware",
+      "is_active": true
+    },
+    {
+      "id": "3",
+      "name": "Essentials",
+      "slug": "essentials",
+      "is_active": true
+    }
+  ],
+  "sub_categories": [
+    {
+      "id": "1",
+      "name": "Dinner Sets",
+      "slug": "dinner-sets",
+      "main_category_id": 1,
+      "is_active": true
+    },
+    {
+      "id": "2",
+      "name": "Serving Dishes",
+      "slug": "serving-dishes",
+      "main_category_id": 1,
+      "is_active": true
+    },
+    {
+      "id": "3",
+      "name": "Cups & Mugs",
+      "slug": "cups",
+      "main_category_id": 2,
+      "is_active": true
+    },
+    {
+      "id": "4",
+      "name": "Teapots",
+      "slug": "teapots",
+      "main_category_id": 2,
+      "is_active": true
+    },
+    {
+      "id": "5",
+      "name": "Plates",
+      "slug": "plates",
+      "main_category_id": 3,
+      "is_active": true
+    },
+    {
+      "id": "6",
+      "name": "Bowls",
+      "slug": "bowls",
+      "main_category_id": 3,
+      "is_active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Lunar Speckle Bowl",
+      "slug": "lunar-speckle-bowl",
+      "price": 42,
+      "sub_category_id": 6,
+      "image": "bowl1.png",
+      "label": null,
+      "is_active": true
+    },
+    {
+      "id": "2",
+      "name": "Midnight Folded Vase",
+      "slug": "midnight-folded-vase",
+      "price": 85,
+      "sub_category_id": 8,
+      "image": "vase1.png",
+      "label": "limited",
+      "is_active": true
+    },
+    {
+      "id": "3",
+      "name": "Raw Clay Tea Mug",
+      "slug": "raw-clay-tea-mug",
+      "price": 28,
+      "sub_category_id": 3,
+      "image": "mug1.png",
+      "label": null,
+      "is_active": true
+    },
+    {
+      "id": "4",
+      "name": "Cracked Glaze Dinner Plate",
+      "slug": "cracked-glaze-dinner-plate",
+      "price": 38,
+      "sub_category_id": 5,
+      "image": "plate1.png",
+      "label": null,
+      "is_active": true
+    },
+    {
+      "id": "5",
+      "name": "Ash Grey Tapas Bowl",
+      "slug": "ash-grey-tapas-bowl",
+      "price": 24,
+      "sub_category_id": 6,
+      "image": "bowl2.png",
+      "label": null,
+      "is_active": true
+    },
+    {
+      "id": "6",
+      "name": "Large Lidded Serving Pot",
+      "slug": "large-lidded-serving-pot",
+      "price": 110,
+      "sub_category_id": 9,
+      "image": "pot1.png",
+      "label": "new",
+      "is_active": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
